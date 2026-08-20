@@ -1,0 +1,15 @@
+venv/
+.env
+__pycache__/
+.DS_Store
+.cursor/
+
+git init
+git add .
+git commit -m "Initial commit: LangGraph HITL Support Agent with Streamlit"
+cat << 'EOF' > .gitignore
+venv/
+.env
+__pycache__/
+.DS_Store
+.cursor/
